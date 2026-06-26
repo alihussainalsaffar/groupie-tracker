@@ -1,0 +1,33 @@
+# Compiled binaries & build output
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+/bin/
+/build/
+/dist/
+
+# Coverage / profiling
+*.out
+coverage.*
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Cloud / editor / OS junk
+*.cloud
+.cloud/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__MACOSX/

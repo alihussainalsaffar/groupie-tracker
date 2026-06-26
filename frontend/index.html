@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/static/styles.css">
+  <title>Groupie Tracker</title>
+</head>
+<body>
+  <br>
+  <h1>Groupie Tracker</h1>
+  <br>
+  <div class="searchbar">
+    <form method="GET" action="/">
+      {{if .IsSearch}}
+        <a href="/">Reset</a>
+      {{end}}
+      <input type="text" name="search" placeholder="Search for artists..." list="suggestions">
+      <datalist id="suggestions">
+        {{range .Suggestions}}
+          <option value="{{ .Name }}">
+          {{ .Type }}
+        {{end}}
+      </datalist>
+      <button type="submit">Search</button>
+      
+    </form>
+  </div>
+  <div class="artists">
+    {{ range .Artists }}
+    <a href="/artist/{{ .ID }}" class="artist">
+      <img src="{{ .Image }}" alt="{{ .Name }}" class="{{ if eq .ID 21}}blur-image{{ end }}">
+      <h3>{{ .Name }}</h3>
+    </a>
+    {{ else }}
+      <p>No artists found</p>
+    {{ end }}
+  </div>
+</body>
+</html>
