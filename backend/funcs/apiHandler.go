@@ -6,7 +6,7 @@ import (
 )
 
 func ApiMain() []string {
-	apiURL := "https://groupietrackers.herokuapp.com/api"
+	apiURL := "https://groupietrackers.01edu.ai/api"
 	body := ReadUrl(apiURL)
 
 	var main Main

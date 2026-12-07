@@ -1,6 +1,6 @@
 # groupie-tracker
 
-A **Go** web application that consumes the [Groupie Trackers API](https://groupietrackers.herokuapp.com/api) and presents bands and artists through a clean, server-rendered interface — including artist details, concert locations and dates, and a live **search bar**.
+A **Go** web application that consumes the [Groupie Trackers API](https://groupietrackers.01edu.ai/api) and presents bands and artists through a clean, server-rendered interface — including artist details, concert locations and dates, and a live **search bar**.
 
 ## Features
 
